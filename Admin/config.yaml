@@ -1,0 +1,43 @@
+backend:
+  name: git-gateway
+  branch: main  # Replace with your main branch name
+
+media_folder: "images/uploads"   # Where uploaded images are stored
+public_folder: "/images/uploads" # Path used in the site
+
+collections:
+  - name: "hats"
+    label: "Hats"
+    folder: "content/hats"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "Price", name: "price", widget: "number"}
+      - {label: "Stock", name: "stock", widget: "select", options: ["In Stock", "Out of Stock"]}
+
+  - name: "patches"
+    label: "Patches"
+    folder: "content/patches"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Color", name: "color", widget: "string"}
+      - {label: "Shape", name: "shape", widget: "string"}
+      - {label: "Width", name: "width", widget: "string"}
+      - {label: "Height", name: "height", widget: "string"}
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "Price", name: "price", widget: "number"}
+      - {label: "Stock", name: "stock", widget: "select", options: ["In Stock", "Out of Stock"]}
+
+  - name: "premade_hats"
+    label: "Premade Hats"
+    folder: "content/premade_hats"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Name", name: "name", widget: "string"}
+      - {label: "Image", name: "image", widget: "image"}
+      - {label: "Price", name: "price", widget: "number"}
+      - {label: "Stock", name: "stock", widget: "select", options: ["In Stock", "Out of Stock"]}
